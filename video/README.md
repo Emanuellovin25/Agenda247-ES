@@ -21,12 +21,14 @@ Randarea folosește Google Chrome din `/Applications` (vezi `remotion.config.ts`
 
 ## Vocea (versiunea Spania)
 
-O singură voce și o singură generare: **Marta – Warm & Clear Customer Support** (ElevenLabs, feminină, accent peninsular, `F0l0zg5A8H7I6s7HBQb9`, model `eleven_multilingual_v2`). Spune și replica lui Ximena, și restul textului.
+O singură voce și o singură generare: **Sofia – Natural Conversations** (ElevenLabs, feminină, accent peninsular, `eZxqQzb5CuYo3Kl6EXfZ`, model `eleven_multilingual_v2`). Spune și replica lui Ximena, și restul textului.
 
-`scripts/eleven_one.py` trimite toate cele 20 de fraze din `src/lines.json` într-un singur text, cu pauze `<break time="0.9s" />` între ele, apoi taie fișierul pe fraze după momentul fiecărei litere. Generarea întreagă rămâne în `voce/raw/full.mp3` și `full.json` (în afara git), deci tăierea se poate reface fără credite.
+`scripts/eleven_one.py` trimite cele 20 de fraze din `src/lines.json` ca un singur paragraf, fără pauze forțate, ca vocea să lege frazele firesc și să coboare intonația la punct. Apoi taie citirea pe fraze, la mijlocul liniștii dintre ele, în fișiere WAV (`public/audio/NN.wav`): puse cap la cap refac exact citirea, fără goluri. Generarea întreagă rămâne în `voce/raw/` (în afara git), deci tăierea se poate reface fără credite.
+
+Fiecare cadru durează cât bucata lui de voce (`src/timing.ts`); doar o frază scurtă terminată cu punct ține cadrul minimum 1,5 s, iar ultimul cadru 3 s. Un efect sonor care ar cădea după sfârșitul cadrului lui nu se mai pune (`src/sound.ts`).
 
 ```bash
-python3 scripts/eleven_one.py              # o generare (≈ 1.150 de caractere din credite)
+python3 scripts/eleven_one.py              # o generare (≈ 800 de caractere din credite)
 python3 scripts/eleven_one.py --reprocess  # refă tăierea din voce/raw, fără credite
 /opt/homebrew/bin/python3.11 scripts/music_fit.py
 npm run render

@@ -19,8 +19,18 @@ SEAM_NEAR = 45.0  # tăietura: în groove, înainte de outro
 
 
 def total_seconds() -> float:
+    import re
     audio = json.loads((ROOT / "src/audio.json").read_text())
-    return sum(max(90 if i == len(audio) - 1 else 66, a["frames"] + 18, a.get("hold", 0)) for i, a in enumerate(audio)) / 30
+    lines = json.loads((ROOT / "src/lines.json").read_text())
+    tot = 0
+    for i, a in enumerate(audio):  # same rule as src/timing.ts
+        if i == len(audio) - 1:
+            tot += max(90, a["frames"])
+        elif re.search(r'[.!?]["”»]?$', lines[i]["text"].strip()):
+            tot += max(45, a["frames"])
+        else:
+            tot += a["frames"]
+    return tot / 30
 
 
 def main() -> None:

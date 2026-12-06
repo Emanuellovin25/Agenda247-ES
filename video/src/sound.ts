@@ -32,7 +32,7 @@ const CUES: Cue[] = [
 const CUTS: Cue[] = TIMINGS.slice(1).map((_, i) => [i + 2, -4, i % 2 ? "whoosh" : "whoosh-low", 0.16]);
 
 export const SFX = [...CUES, ...CUTS]
-  .filter(([, , , vol]) => vol > 0)
+  .filter(([shot, at, , vol]) => vol > 0 && at < TIMINGS[shot - 1].len - 2)
   .map(([shot, at, name, vol]) => ({ from: Math.max(0, TIMINGS[shot - 1].from + at), name, vol }));
 
 /* Muzica: mai încet cât vorbește cineva, cu rampă de 8 cadre. */
