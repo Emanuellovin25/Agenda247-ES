@@ -17,7 +17,7 @@ npx serve -l 4173 .
 
 ## De făcut înainte de lansare
 
-- **Asistenta se numește Sofía** pe tot site-ul, în video și în voce (vocea ElevenLabs „Sofia – Natural Conversations”, accent peninsular). **Agentul vocal din demo** (`/api/ximena-token`) e însă tot agentul „Ximena” mexican din VOICE AI: până se face agentul Sofía, demo-ul răspunde cu alt nume și alt accent decât spune pagina. Când există, se schimbă rewrite-ul din `vercel.json`.
+- **Asistenta se numește Sofía** pe tot site-ul, în video și în voce (vocea ElevenLabs „Sofia – Natural Conversations”, accent peninsular). **Agentul vocal din demo** e „Sitio web – Agenda24/7 ES (Sofía)” (`agent_7001m95b8kd3f7vv5fj9f93anmkx`): copie identică a agentului Ximena din VOICE AI, cu altă voce și `nombre_agente` = Sofía. Pagina cere tokenul la `/api/sofia-token`, pe care `vercel.json` îl trimite la `voice-ai…/api/site-demo/token?site=es`. Restul datelor clinicii din demo (prețuri, adresă, fus orar) sunt încă cele ale agentului mexican; dacă le schimbi pe Ximena, schimbă-le și aici.
 - **Videoul** e refăcut pentru Spania: textele și cadrele (60 €, móvil, hueco, clínica), vocea Sofia (accent peninsular), citită legat dintr-o singură generare. Proiectul e în `video/` (vezi `video/README.md`).
 - **Fotografia din „Llamadas perdidas”** e nouă: dentist și pacientă într-o clínica cu vedere spre o stradă din Madrid, generată cu AI (`assets/img/photo-es-clinica*.jpg`).
 - **Cerințele pentru un număr spaniol** (DNI/NIE, justificante de domicilio, CIF) trebuie confirmate cu furnizorul de telefonie.
