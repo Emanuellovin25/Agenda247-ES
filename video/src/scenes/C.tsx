@@ -314,7 +314,7 @@ const CTA: React.FC<{ tap?: boolean }> = ({ tap }) => {
             boxShadow: "0 40px 70px -30px rgba(6,82,92,.7)",
           }}
         >
-          Habla con Ximena
+          Habla con Sofía
           <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke={C.bg} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
             <path d="M5 12h14M13 6l6 6-6 6" />
           </svg>

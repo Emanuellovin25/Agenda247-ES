@@ -10,7 +10,7 @@ import { ShotLen, clamp, ease } from "./common";
 */
 type Kind = "zoom" | "left" | "right" | "up" | "down" | "still";
 const KINDS: Kind[] = [
-  "zoom", "up", "zoom", "zoom", "left", // 1-5: ring, missed calls, Ximena answers, "no es una persona", the phone in daylight
+  "zoom", "up", "zoom", "zoom", "left", // 1-5: ring, missed calls, Sofía answers, "no es una persona", the phone in daylight
   "up", "zoom", "still", "left", "up", // 6-10: the name, the tooth, its checks, the funnel, the price tag
   "right", "zoom", "zoom", "down", "zoom", // 11-15: the chat, the calendar grid, the event lands, the tray, the notification
   "left", "zoom", "zoom", "up", "still", // 16-20: day to night, zero missed, the logo, the CTA, the tap

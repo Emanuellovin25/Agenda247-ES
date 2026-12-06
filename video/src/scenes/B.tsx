@@ -376,7 +376,7 @@ export const S11: React.FC = () => {
         >
           <div style={{ display: "flex", alignItems: "center", gap: 18, padding: "30px 40px", borderBottom: `2px solid ${C.surface}`, fontSize: 38, color: C.muted }}>
             <span style={{ width: 18, height: 18, borderRadius: "50%", background: C.green }} />
-            <b style={{ color: C.deep, fontWeight: 600 }}>Ximena</b> · En llamada
+            <b style={{ color: C.deep, fontWeight: 600 }}>Sofía</b> · En llamada
             <span style={{ marginLeft: "auto", fontVariantNumeric: "tabular-nums" }}>01:{(12 + Math.floor(frame / 30)).toString()}</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 22, padding: "36px 36px 44px" }}>

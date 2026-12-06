@@ -17,7 +17,7 @@ npx serve -l 4173 .
 
 ## De făcut înainte de lansare
 
-- **Agentul vocal din demo** (`/api/ximena-token`) e tot agentul „Ximena” mexican din VOICE AI. Pagina spune acum „español de España”, deci trebuie făcut un agent cu voce și expresii din Spania și schimbat rewrite-ul din `vercel.json`.
+- **Asistenta se numește Sofía** pe tot site-ul, în video și în voce (vocea ElevenLabs „Sofia – Natural Conversations”, accent peninsular). **Agentul vocal din demo** (`/api/ximena-token`) e însă tot agentul „Ximena” mexican din VOICE AI: până se face agentul Sofía, demo-ul răspunde cu alt nume și alt accent decât spune pagina. Când există, se schimbă rewrite-ul din `vercel.json`.
 - **Videoul** e refăcut pentru Spania: textele și cadrele (60 €, móvil, hueco, clínica), vocea Sofia (accent peninsular), citită legat dintr-o singură generare. Proiectul e în `video/` (vezi `video/README.md`).
 - **Fotografia din „Llamadas perdidas”** e nouă: dentist și pacientă într-o clínica cu vedere spre o stradă din Madrid, generată cu AI (`assets/img/photo-es-clinica*.jpg`).
 - **Cerințele pentru un număr spaniol** (DNI/NIE, justificante de domicilio, CIF) trebuie confirmate cu furnizorul de telefonie.

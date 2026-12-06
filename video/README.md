@@ -21,7 +21,7 @@ Randarea folosește Google Chrome din `/Applications` (vezi `remotion.config.ts`
 
 ## Vocea (versiunea Spania)
 
-O singură voce și o singură generare: **Sofia – Natural Conversations** (ElevenLabs, feminină, accent peninsular, `eZxqQzb5CuYo3Kl6EXfZ`, model `eleven_multilingual_v2`). Spune și replica lui Ximena, și restul textului.
+O singură voce și o singură generare: **Sofia – Natural Conversations** (ElevenLabs, feminină, accent peninsular, `eZxqQzb5CuYo3Kl6EXfZ`, model `eleven_multilingual_v2`). Spune și replica lui Sofía, și restul textului.
 
 `scripts/eleven_one.py` trimite cele 20 de fraze din `src/lines.json` ca un singur paragraf, fără pauze forțate, ca vocea să lege frazele firesc și să coboare intonația la punct. Apoi taie citirea pe fraze, la mijlocul liniștii dintre ele, în fișiere WAV (`public/audio/NN.wav`): puse cap la cap refac exact citirea, fără goluri. Generarea întreagă rămâne în `voce/raw/` (în afara git), deci tăierea se poate reface fără credite.
 
@@ -40,8 +40,8 @@ Altă voce: `VOICE_ID=...` în `video/.env`. Vechiul `scripts/eleven.py` (două 
 
 ## Muzica și efectele
 
-- **Muzica:** o piesă ElevenLabs Music (`music_v1`, 96 BPM) generată dintr-un plan pe secțiuni potrivit cadrelor: intro tensionat până apare Ximena (13,2 s), groove până la logo (47,4 s), apoi final. Originalul stă în `voce/music/eleven.mp3`. Piesa se stingea pe la 51 s, așa că `scripts/music_fit.py` repetă 2 măsuri din groove, tăiate pe bătaie, ca finalul să cadă pe ultimul cadru. Rezultatul e `public/music/bed.mp3`. Muzica scade automat sub voce (`musicVolume` din `src/sound.ts`).
-- **Efectele:** sintetizate local de `scripts/sound.py` în `public/sfx/` (apel, foșnet pe tăieturi, pop pe bife, notificare, sunet clar la Ximena și la logo, click). Ce efect cade pe ce cadru se schimbă în lista `CUES` din `src/sound.ts`.
+- **Muzica:** o piesă ElevenLabs Music (`music_v1`, 96 BPM) generată dintr-un plan pe secțiuni potrivit cadrelor: intro tensionat până apare Sofía (13,2 s), groove până la logo (47,4 s), apoi final. Originalul stă în `voce/music/eleven.mp3`. Piesa se stingea pe la 51 s, așa că `scripts/music_fit.py` repetă 2 măsuri din groove, tăiate pe bătaie, ca finalul să cadă pe ultimul cadru. Rezultatul e `public/music/bed.mp3`. Muzica scade automat sub voce (`musicVolume` din `src/sound.ts`).
+- **Efectele:** sintetizate local de `scripts/sound.py` în `public/sfx/` (apel, foșnet pe tăieturi, pop pe bife, notificare, sunet clar la Sofía și la logo, click). Ce efect cade pe ce cadru se schimbă în lista `CUES` din `src/sound.ts`.
 
 ```bash
 /opt/homebrew/bin/python3.11 scripts/music_fit.py   # după ce se schimbă lungimea cadrelor

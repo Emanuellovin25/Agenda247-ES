@@ -133,7 +133,7 @@ const SpeakerIcon: React.FC<{ color: string }> = ({ color }) => (
   </svg>
 );
 
-const KEY_WORDS = /^(Ximena|IA|urgencias|Google|Calendar|cita|móvil|domingo|24\/7|gratis|precios)[.,:!?…]*$/i;
+const KEY_WORDS = /^(Sofía|IA|urgencias|Google|Calendar|cita|móvil|domingo|24\/7|gratis|precios)[.,:!?…]*$/i;
 
 /** Burned-in caption: each word lights up when the voice says it (ElevenLabs word timings in audio.json);
     without timings, revealed evenly over the line. */
@@ -180,7 +180,7 @@ export const Caption: React.FC<{ line: Line; start?: number; speech?: number; wo
               letterSpacing: 0.3,
             }}
           >
-            <SpeakerIcon color={C.night} /> Así suena Ximena
+            <SpeakerIcon color={C.night} /> Así suena Sofía
           </div>
         )}
         <div

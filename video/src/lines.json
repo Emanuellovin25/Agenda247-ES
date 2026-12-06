@@ -1,15 +1,15 @@
 [
   {"speaker": "narrador", "text": "Cada vez que no coges el teléfono…"},
   {"speaker": "narrador", "text": "ese paciente llama a otra clínica."},
-  {"speaker": "ximena", "text": "Clínica Dental Sonrisa, le atiende Ximena. ¿En qué puedo ayudarle?"},
+  {"speaker": "ximena", "text": "Clínica Dental Sonrisa, le atiende Sofía. ¿En qué puedo ayudarle?"},
   {"speaker": "narrador", "text": "Esa llamada no la ha cogido una persona."},
-  {"speaker": "narrador", "text": "La ha cogido Ximena, recepcionista con IA."},
+  {"speaker": "narrador", "text": "La ha cogido Sofía, recepcionista con IA."},
   {"speaker": "narrador", "text": "Y el nombre lo eliges tú."},
   {"speaker": "narrador", "text": "Resuelve dudas, precios y horarios,"},
   {"speaker": "narrador", "text": "solo con la información de tu clínica."},
   {"speaker": "narrador", "text": "Pregunta el motivo y detecta urgencias."},
   {"speaker": "narrador", "text": "¿Solo llamaba para preguntar precios?"},
-  {"speaker": "narrador", "text": "Ximena le propone un día para venir."},
+  {"speaker": "narrador", "text": "Sofía le propone un día para venir."},
   {"speaker": "narrador", "text": "Busca un hueco libre en tu Google Calendar,"},
   {"speaker": "narrador", "text": "y le reserva la cita."},
   {"speaker": "narrador", "text": "Al momento te llega al móvil,"},
@@ -17,6 +17,6 @@
   {"speaker": "narrador", "text": "A mediodía, de noche o en domingo:"},
   {"speaker": "narrador", "text": "ninguna llamada se queda sin contestar."},
   {"speaker": "narrador", "text": "Agenda 24/7.", "tts": "Agenda veinticuatro siete."},
-  {"speaker": "narrador", "text": "Pruébalo tú mismo: habla con Ximena ahora, gratis."},
+  {"speaker": "narrador", "text": "Pruébalo tú mismo: habla con Sofía ahora, gratis."},
   {"speaker": "narrador", "text": "Pulsa el botón."}
 ]

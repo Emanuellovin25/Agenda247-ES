@@ -1,188 +1,188 @@
 [
   {
     "file": "audio/01.wav",
-    "seconds": 1.767,
-    "frames": 53,
-    "speech": 47,
+    "seconds": 1.733,
+    "frames": 52,
+    "speech": 48,
     "words": [
       {
         "text": "Cada",
         "start": 0.0,
-        "end": 0.244
+        "end": 0.232
       },
       {
         "text": "vez",
-        "start": 0.29,
-        "end": 0.395
+        "start": 0.267,
+        "end": 0.372
       },
       {
         "text": "que",
-        "start": 0.441,
-        "end": 0.511
+        "start": 0.418,
+        "end": 0.488
       },
       {
         "text": "no",
-        "start": 0.557,
-        "end": 0.615
+        "start": 0.522,
+        "end": 0.592
       },
       {
         "text": "coges",
-        "start": 0.662,
-        "end": 0.906
+        "start": 0.627,
+        "end": 0.859
       },
       {
         "text": "el",
-        "start": 0.952,
-        "end": 1.01
+        "start": 0.917,
+        "end": 0.975
       },
       {
         "text": "teléfono…",
-        "start": 1.068,
-        "end": 1.73
+        "start": 1.033,
+        "end": 1.733
       }
     ]
   },
   {
     "file": "audio/02.wav",
-    "seconds": 2.433,
-    "frames": 73,
-    "speech": 61,
+    "seconds": 2.267,
+    "frames": 68,
+    "speech": 56,
     "words": [
       {
         "text": "ese",
-        "start": 0.207,
-        "end": 0.392
+        "start": 0.148,
+        "end": 0.345
       },
       {
         "text": "paciente",
-        "start": 0.439,
-        "end": 0.857
+        "start": 0.38,
+        "end": 0.74
       },
       {
         "text": "llama",
-        "start": 0.88,
-        "end": 1.089
+        "start": 0.763,
+        "end": 0.972
       },
       {
         "text": "a",
-        "start": 1.112,
-        "end": 1.228
+        "start": 0.995,
+        "end": 1.019
       },
       {
         "text": "otra",
-        "start": 1.263,
-        "end": 1.449
+        "start": 1.077,
+        "end": 1.274
       },
       {
         "text": "clínica.",
-        "start": 1.484,
-        "end": 2.146
+        "start": 1.309,
+        "end": 1.971
       }
     ]
   },
   {
     "file": "audio/03.wav",
-    "seconds": 5.167,
-    "frames": 155,
-    "speech": 144,
+    "seconds": 5.0,
+    "frames": 150,
+    "speech": 139,
     "words": [
       {
         "text": "Clínica",
-        "start": 0.409,
-        "end": 0.862
+        "start": 0.4,
+        "end": 0.83
       },
       {
         "text": "Dental",
-        "start": 0.897,
-        "end": 1.187
+        "start": 0.865,
+        "end": 1.178
       },
       {
         "text": "Sonrisa,",
-        "start": 1.233,
-        "end": 1.942
+        "start": 1.236,
+        "end": 2.014
       },
       {
         "text": "le",
-        "start": 2.151,
-        "end": 2.232
+        "start": 2.258,
+        "end": 2.351
       },
       {
         "text": "atiende",
-        "start": 2.255,
-        "end": 2.511
+        "start": 2.374,
+        "end": 2.653
       },
       {
-        "text": "Ximena.",
-        "start": 2.569,
-        "end": 3.149
+        "text": "Sofía.",
+        "start": 2.699,
+        "end": 3.268
       },
       {
         "text": "¿En",
-        "start": 3.532,
-        "end": 3.788
+        "start": 3.477,
+        "end": 3.697
       },
       {
         "text": "qué",
-        "start": 3.846,
-        "end": 3.927
+        "start": 3.755,
+        "end": 3.837
       },
       {
         "text": "puedo",
-        "start": 3.973,
-        "end": 4.182
+        "start": 3.883,
+        "end": 4.057
       },
       {
         "text": "ayudarle?",
-        "start": 4.206,
-        "end": 4.937
+        "start": 4.081,
+        "end": 4.742
       }
     ]
   },
   {
     "file": "audio/04.wav",
-    "seconds": 3.133,
-    "frames": 94,
-    "speech": 85,
+    "seconds": 2.567,
+    "frames": 77,
+    "speech": 69,
     "words": [
       {
         "text": "Esa",
-        "start": 0.374,
-        "end": 0.618
+        "start": 0.346,
+        "end": 0.578
       },
       {
         "text": "llamada",
-        "start": 0.641,
-        "end": 1.094
+        "start": 0.601,
+        "end": 0.938
       },
       {
         "text": "no",
-        "start": 1.303,
-        "end": 1.453
+        "start": 0.985,
+        "end": 1.054
       },
       {
         "text": "la",
-        "start": 1.512,
-        "end": 1.581
+        "start": 1.101,
+        "end": 1.159
       },
       {
         "text": "ha",
-        "start": 1.639,
-        "end": 1.686
+        "start": 1.205,
+        "end": 1.252
       },
       {
         "text": "cogido",
-        "start": 1.744,
-        "end": 2.092
+        "start": 1.31,
+        "end": 1.612
       },
       {
         "text": "una",
-        "start": 2.15,
-        "end": 2.289
+        "start": 1.635,
+        "end": 1.739
       },
       {
         "text": "persona.",
-        "start": 2.336,
-        "end": 2.94
+        "start": 1.786,
+        "end": 2.401
       }
     ]
   },
@@ -190,113 +190,113 @@
     "file": "audio/05.wav",
     "seconds": 3.233,
     "frames": 97,
-    "speech": 89,
+    "speech": 88,
     "words": [
       {
         "text": "La",
-        "start": 0.317,
-        "end": 0.422
+        "start": 0.275,
+        "end": 0.38
       },
       {
         "text": "ha",
-        "start": 0.468,
-        "end": 0.526
+        "start": 0.403,
+        "end": 0.473
       },
       {
         "text": "cogido",
-        "start": 0.584,
-        "end": 0.921
+        "start": 0.519,
+        "end": 0.856
       },
       {
-        "text": "Ximena,",
-        "start": 0.979,
-        "end": 1.571
+        "text": "Sofía,",
+        "start": 0.902,
+        "end": 1.564
       },
       {
         "text": "recepcionista",
-        "start": 1.815,
-        "end": 2.465
+        "start": 1.808,
+        "end": 2.435
       },
       {
         "text": "con",
-        "start": 2.512,
-        "end": 2.651
+        "start": 2.481,
+        "end": 2.62
       },
       {
         "text": "IA.",
-        "start": 2.709,
-        "end": 3.104
+        "start": 2.678,
+        "end": 3.073
       }
     ]
   },
   {
     "file": "audio/06.wav",
-    "seconds": 2.033,
-    "frames": 61,
-    "speech": 49,
+    "seconds": 2.167,
+    "frames": 65,
+    "speech": 55,
     "words": [
       {
         "text": "Y",
-        "start": 0.312,
-        "end": 0.393
+        "start": 0.281,
+        "end": 0.363
       },
       {
         "text": "el",
-        "start": 0.463,
-        "end": 0.509
+        "start": 0.421,
+        "end": 0.479
       },
       {
         "text": "nombre",
-        "start": 0.591,
-        "end": 0.858
+        "start": 0.56,
+        "end": 0.909
       },
       {
         "text": "lo",
-        "start": 0.904,
-        "end": 0.985
+        "start": 1.083,
+        "end": 1.21
       },
       {
         "text": "eliges",
-        "start": 1.009,
-        "end": 1.345
+        "start": 1.234,
+        "end": 1.547
       },
       {
         "text": "tú.",
-        "start": 1.403,
-        "end": 1.833
+        "start": 1.617,
+        "end": 1.988
       }
     ]
   },
   {
     "file": "audio/07.wav",
-    "seconds": 3.0,
-    "frames": 90,
-    "speech": 82,
+    "seconds": 2.667,
+    "frames": 80,
+    "speech": 73,
     "words": [
       {
         "text": "Resuelve",
-        "start": 0.403,
-        "end": 0.774
+        "start": 0.332,
+        "end": 0.762
       },
       {
         "text": "dudas,",
-        "start": 0.809,
-        "end": 1.25
+        "start": 0.797,
+        "end": 1.249
       },
       {
         "text": "precios",
-        "start": 1.424,
-        "end": 1.912
+        "start": 1.423,
+        "end": 1.818
       },
       {
         "text": "y",
-        "start": 2.063,
-        "end": 2.156
+        "start": 1.876,
+        "end": 1.899
       },
       {
         "text": "horarios,",
-        "start": 2.225,
-        "end": 2.945
+        "start": 1.923,
+        "end": 2.55
       }
     ]
   },
@@ -308,76 +308,76 @@
     "words": [
       {
         "text": "solo",
-        "start": 0.27,
-        "end": 0.526
+        "start": 0.209,
+        "end": 0.464
       },
       {
         "text": "con",
-        "start": 0.561,
-        "end": 0.653
+        "start": 0.499,
+        "end": 0.592
       },
       {
         "text": "la",
-        "start": 0.677,
-        "end": 0.723
+        "start": 0.627,
+        "end": 0.673
       },
       {
         "text": "información",
-        "start": 0.746,
-        "end": 1.222
+        "start": 0.696,
+        "end": 1.207
       },
       {
         "text": "de",
-        "start": 1.246,
-        "end": 1.304
+        "start": 1.23,
+        "end": 1.288
       },
       {
         "text": "tu",
-        "start": 1.338,
-        "end": 1.42
+        "start": 1.323,
+        "end": 1.405
       },
       {
         "text": "clínica.",
-        "start": 1.455,
-        "end": 2.105
+        "start": 1.451,
+        "end": 2.113
       }
     ]
   },
   {
     "file": "audio/09.wav",
-    "seconds": 2.833,
-    "frames": 85,
-    "speech": 75,
+    "seconds": 3.1,
+    "frames": 93,
+    "speech": 83,
     "words": [
       {
         "text": "Pregunta",
-        "start": 0.316,
-        "end": 0.687
+        "start": 0.324,
+        "end": 0.811
       },
       {
         "text": "el",
-        "start": 0.71,
-        "end": 0.757
+        "start": 0.834,
+        "end": 0.881
       },
       {
         "text": "motivo",
-        "start": 0.815,
-        "end": 1.233
+        "start": 0.927,
+        "end": 1.403
       },
       {
         "text": "y",
-        "start": 1.36,
-        "end": 1.442
+        "start": 1.531,
+        "end": 1.612
       },
       {
         "text": "detecta",
-        "start": 1.511,
-        "end": 1.836
+        "start": 1.682,
+        "end": 2.03
       },
       {
         "text": "urgencias.",
-        "start": 1.871,
-        "end": 2.626
+        "start": 2.053,
+        "end": 2.878
       }
     ]
   },
@@ -385,75 +385,75 @@
     "file": "audio/10.wav",
     "seconds": 2.567,
     "frames": 77,
-    "speech": 67,
+    "speech": 66,
     "words": [
       {
         "text": "¿Solo",
-        "start": 0.176,
-        "end": 0.652
+        "start": 0.161,
+        "end": 0.579
       },
       {
         "text": "llamaba",
-        "start": 0.675,
-        "end": 1.035
+        "start": 0.602,
+        "end": 0.927
       },
       {
         "text": "para",
-        "start": 1.082,
-        "end": 1.233
+        "start": 0.974,
+        "end": 1.148
       },
       {
         "text": "preguntar",
-        "start": 1.267,
-        "end": 1.662
+        "start": 1.194,
+        "end": 1.612
       },
       {
         "text": "precios?",
-        "start": 1.72,
-        "end": 2.428
+        "start": 1.682,
+        "end": 2.32
       }
     ]
   },
   {
     "file": "audio/11.wav",
-    "seconds": 2.3,
-    "frames": 69,
-    "speech": 60,
+    "seconds": 2.4,
+    "frames": 72,
+    "speech": 64,
     "words": [
       {
-        "text": "Ximena",
-        "start": 0.372,
-        "end": 0.709
+        "text": "Sofía",
+        "start": 0.357,
+        "end": 0.717
       },
       {
         "text": "le",
-        "start": 0.755,
-        "end": 0.813
+        "start": 0.763,
+        "end": 0.833
       },
       {
         "text": "propone",
-        "start": 0.848,
-        "end": 1.185
+        "start": 0.868,
+        "end": 1.251
       },
       {
         "text": "un",
-        "start": 1.22,
-        "end": 1.278
+        "start": 1.309,
+        "end": 1.379
       },
       {
         "text": "día",
-        "start": 1.324,
-        "end": 1.452
+        "start": 1.437,
+        "end": 1.576
       },
       {
         "text": "para",
-        "start": 1.498,
-        "end": 1.649
+        "start": 1.611,
+        "end": 1.774
       },
       {
         "text": "venir.",
-        "start": 1.696,
-        "end": 2.149
+        "start": 1.82,
+        "end": 2.25
       }
     ]
   },
@@ -461,331 +461,331 @@
     "file": "audio/12.wav",
     "seconds": 2.967,
     "frames": 89,
-    "speech": 80,
+    "speech": 82,
     "words": [
       {
         "text": "Busca",
-        "start": 0.29,
-        "end": 0.603
+        "start": 0.291,
+        "end": 0.616
       },
       {
         "text": "un",
-        "start": 0.638,
-        "end": 0.684
+        "start": 0.639,
+        "end": 0.685
       },
       {
         "text": "hueco",
-        "start": 0.708,
-        "end": 0.974
+        "start": 0.72,
+        "end": 1.01
       },
       {
         "text": "libre",
-        "start": 1.032,
-        "end": 1.358
+        "start": 1.057,
+        "end": 1.417
       },
       {
         "text": "en",
-        "start": 1.532,
-        "end": 1.671
+        "start": 1.568,
+        "end": 1.719
       },
       {
         "text": "tu",
-        "start": 1.729,
-        "end": 1.834
+        "start": 1.777,
+        "end": 1.87
       },
       {
         "text": "Google",
-        "start": 1.868,
-        "end": 2.17
+        "start": 1.916,
+        "end": 2.195
       },
       {
         "text": "Calendar,",
-        "start": 2.193,
-        "end": 2.82
+        "start": 2.218,
+        "end": 2.88
       }
     ]
   },
   {
     "file": "audio/13.wav",
-    "seconds": 1.767,
-    "frames": 53,
-    "speech": 42,
+    "seconds": 1.833,
+    "frames": 55,
+    "speech": 43,
     "words": [
       {
         "text": "y",
-        "start": 0.296,
-        "end": 0.377
+        "start": 0.238,
+        "end": 0.319
       },
       {
         "text": "le",
-        "start": 0.458,
-        "end": 0.516
+        "start": 0.4,
+        "end": 0.47
       },
       {
         "text": "reserva",
-        "start": 0.563,
-        "end": 0.888
+        "start": 0.54,
+        "end": 0.923
       },
       {
         "text": "la",
-        "start": 0.923,
-        "end": 0.981
+        "start": 0.958,
+        "end": 1.016
       },
       {
         "text": "cita.",
-        "start": 1.027,
-        "end": 1.526
+        "start": 1.062,
+        "end": 1.538
       }
     ]
   },
   {
     "file": "audio/14.wav",
-    "seconds": 1.8,
-    "frames": 54,
-    "speech": 50,
+    "seconds": 1.867,
+    "frames": 56,
+    "speech": 52,
     "words": [
       {
         "text": "Al",
-        "start": 0.363,
-        "end": 0.502
+        "start": 0.402,
+        "end": 0.541
       },
       {
         "text": "momento",
-        "start": 0.549,
-        "end": 0.851
+        "start": 0.576,
+        "end": 0.901
       },
       {
         "text": "te",
-        "start": 0.897,
-        "end": 0.978
+        "start": 0.947,
+        "end": 1.029
       },
       {
         "text": "llega",
-        "start": 1.002,
-        "end": 1.211
+        "start": 1.052,
+        "end": 1.261
       },
       {
         "text": "al",
-        "start": 1.234,
-        "end": 1.292
+        "start": 1.284,
+        "end": 1.342
       },
       {
         "text": "móvil,",
-        "start": 1.338,
-        "end": 1.756
+        "start": 1.4,
+        "end": 1.818
       }
     ]
   },
   {
     "file": "audio/15.wav",
-    "seconds": 3.1,
-    "frames": 93,
-    "speech": 82,
+    "seconds": 3.4,
+    "frames": 102,
+    "speech": 88,
     "words": [
       {
         "text": "con",
-        "start": 0.107,
-        "end": 0.281
+        "start": 0.125,
+        "end": 0.323
       },
       {
         "text": "nombre,",
-        "start": 0.339,
-        "end": 0.722
+        "start": 0.404,
+        "end": 0.857
       },
       {
         "text": "teléfono,",
-        "start": 0.815,
-        "end": 1.5
+        "start": 0.95,
+        "end": 1.693
       },
       {
         "text": "motivo",
-        "start": 1.616,
-        "end": 2.139
+        "start": 1.82,
+        "end": 2.319
       },
       {
         "text": "y",
-        "start": 2.313,
-        "end": 2.429
+        "start": 2.494,
+        "end": 2.61
       },
       {
         "text": "hora.",
-        "start": 2.487,
-        "end": 2.859
+        "start": 2.691,
+        "end": 3.063
       }
     ]
   },
   {
     "file": "audio/16.wav",
-    "seconds": 2.733,
-    "frames": 82,
-    "speech": 73,
+    "seconds": 2.9,
+    "frames": 87,
+    "speech": 82,
     "words": [
       {
         "text": "A",
-        "start": 0.362,
-        "end": 0.42
+        "start": 0.475,
+        "end": 0.556
       },
       {
         "text": "mediodía,",
-        "start": 0.502,
-        "end": 1.163
+        "start": 0.638,
+        "end": 1.3
       },
       {
         "text": "de",
-        "start": 1.28,
-        "end": 1.361
+        "start": 1.509,
+        "end": 1.601
       },
       {
         "text": "noche",
-        "start": 1.431,
-        "end": 1.698
+        "start": 1.671,
+        "end": 1.985
       },
       {
         "text": "o",
-        "start": 1.767,
-        "end": 1.802
+        "start": 2.066,
+        "end": 2.101
       },
       {
         "text": "en",
-        "start": 1.837,
-        "end": 1.895
+        "start": 2.147,
+        "end": 2.194
       },
       {
         "text": "domingo:",
-        "start": 1.941,
-        "end": 2.615
+        "start": 2.228,
+        "end": 2.832
       }
     ]
   },
   {
     "file": "audio/17.wav",
-    "seconds": 2.4,
-    "frames": 72,
-    "speech": 63,
+    "seconds": 2.633,
+    "frames": 79,
+    "speech": 67,
     "words": [
       {
         "text": "ninguna",
-        "start": 0.265,
-        "end": 0.625
+        "start": 0.176,
+        "end": 0.582
       },
       {
         "text": "llamada",
-        "start": 0.648,
-        "end": 0.961
+        "start": 0.605,
+        "end": 0.989
       },
       {
         "text": "se",
-        "start": 1.008,
-        "end": 1.089
+        "start": 1.058,
+        "end": 1.163
       },
       {
         "text": "queda",
-        "start": 1.136,
-        "end": 1.298
+        "start": 1.221,
+        "end": 1.383
       },
       {
         "text": "sin",
-        "start": 1.345,
-        "end": 1.472
+        "start": 1.43,
+        "end": 1.581
       },
       {
         "text": "contestar.",
-        "start": 1.519,
-        "end": 2.25
+        "start": 1.627,
+        "end": 2.347
       }
     ]
   },
   {
     "file": "audio/18.wav",
-    "seconds": 1.9,
-    "frames": 57,
-    "speech": 51,
+    "seconds": 2.2,
+    "frames": 66,
+    "speech": 57,
     "words": [
       {
         "text": "Agenda",
-        "start": 0.291,
-        "end": 0.721
+        "start": 0.411,
+        "end": 0.863
       },
       {
         "text": "veinticuatro",
-        "start": 0.756,
-        "end": 1.267
+        "start": 0.898,
+        "end": 1.444
       },
       {
         "text": "siete.",
-        "start": 1.301,
-        "end": 1.801
+        "start": 1.49,
+        "end": 2.013
       }
     ]
   },
   {
     "file": "audio/19.wav",
-    "seconds": 3.767,
-    "frames": 113,
-    "speech": 108,
+    "seconds": 4.0,
+    "frames": 120,
+    "speech": 114,
     "words": [
       {
         "text": "Pruébalo",
-        "start": 0.226,
-        "end": 0.644
+        "start": 0.324,
+        "end": 0.741
       },
       {
         "text": "tú",
-        "start": 0.678,
-        "end": 0.76
+        "start": 0.8,
+        "end": 0.892
       },
       {
         "text": "mismo:",
-        "start": 0.806,
-        "end": 1.352
+        "start": 0.95,
+        "end": 1.473
       },
       {
         "text": "habla",
-        "start": 1.596,
-        "end": 1.898
+        "start": 1.682,
+        "end": 1.961
       },
       {
         "text": "con",
-        "start": 1.944,
-        "end": 2.06
+        "start": 2.007,
+        "end": 2.123
       },
       {
-        "text": "Ximena",
-        "start": 2.107,
-        "end": 2.432
+        "text": "Sofía",
+        "start": 2.17,
+        "end": 2.553
       },
       {
         "text": "ahora,",
-        "start": 2.455,
-        "end": 2.896
+        "start": 2.576,
+        "end": 3.04
       },
       {
         "text": "gratis.",
-        "start": 3.047,
-        "end": 3.685
+        "start": 3.249,
+        "end": 3.888
       }
     ]
   },
   {
     "file": "audio/20.wav",
-    "seconds": 1.233,
-    "frames": 37,
-    "speech": 28,
+    "seconds": 1.3,
+    "frames": 39,
+    "speech": 30,
     "words": [
       {
         "text": "Pulsa",
-        "start": 0.162,
-        "end": 0.476
+        "start": 0.166,
+        "end": 0.503
       },
       {
         "text": "el",
-        "start": 0.499,
-        "end": 0.545
+        "start": 0.526,
+        "end": 0.573
       },
       {
         "text": "botón.",
-        "start": 0.592,
-        "end": 1.233
+        "start": 0.619,
+        "end": 1.3
       }
     ]
   }

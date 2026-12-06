@@ -163,7 +163,7 @@ const Arrow = () => (
   </svg>
 );
 
-/* 3 · Contesta Ximena (voz real) */
+/* 3 · Contesta Sofía (voz real) */
 export const S03: React.FC = () => {
   const frame = useCurrentFrame();
   // one continuous camera move: wide on the phone, then an eased push to the close-up (no cut inside the shot)
@@ -181,7 +181,7 @@ export const S03: React.FC = () => {
       </Stage3D>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 190 }}>
         <Chip dark>
-          <Dot color={C.green} /> Ximena · En llamada · 00:0{secs}
+          <Dot color={C.green} /> Sofía · En llamada · 00:0{secs}
         </Chip>
       </AbsoluteFill>
     </Scene>
@@ -235,7 +235,7 @@ export const S04: React.FC = () => {
   );
 };
 
-/* 5 · Es Ximena, recepcionista con IA */
+/* 5 · Es Sofía, recepcionista con IA */
 export const S05: React.FC = () => {
   const frame = useCurrentFrame();
   const len = useShotLen();
@@ -252,7 +252,7 @@ export const S05: React.FC = () => {
       </Stage3D>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 1110 }}>
         <div style={{ opacity: card, transform: `translateY(${(1 - card) * 30}px)`, textAlign: "center" }}>
-          <div style={{ fontSize: 96, fontWeight: 700, color: C.ink, letterSpacing: -3 }}>Ximena</div>
+          <div style={{ fontSize: 96, fontWeight: 700, color: C.ink, letterSpacing: -3 }}>Sofía</div>
           <div style={{ fontSize: 40, color: C.muted, marginTop: 4 }}>Recepcionista con IA</div>
         </div>
       </AbsoluteFill>
@@ -261,7 +261,7 @@ export const S05: React.FC = () => {
 };
 
 /* 6 · El nombre lo eliges tú */
-const names = ["Ximena", "Lucía", "Carmen", "Marta", "Elena", "Paula", "Ximena", "Lucía", "Carmen", "Marta", "Nuria", "Alba", ""];
+const names = ["Sofía", "Lucía", "Carmen", "Marta", "Elena", "Paula", "Sofía", "Lucía", "Carmen", "Marta", "Nuria", "Alba", ""];
 
 export const S06: React.FC = () => {
   const frame = useCurrentFrame();
