@@ -1,0 +1,773 @@
+[
+  {
+    "file": "audio/01.mp3",
+    "seconds": 1.984,
+    "frames": 60,
+    "words": [
+      {
+        "text": "Cada",
+        "start": 0.0,
+        "end": 0.299
+      },
+      {
+        "text": "vez",
+        "start": 0.345,
+        "end": 0.554
+      },
+      {
+        "text": "que",
+        "start": 0.624,
+        "end": 0.694
+      },
+      {
+        "text": "no",
+        "start": 0.74,
+        "end": 0.821
+      },
+      {
+        "text": "coges",
+        "start": 0.868,
+        "end": 1.135
+      },
+      {
+        "text": "el",
+        "start": 1.181,
+        "end": 1.239
+      },
+      {
+        "text": "teléfono…",
+        "start": 1.286,
+        "end": 1.984
+      }
+    ]
+  },
+  {
+    "file": "audio/02.mp3",
+    "seconds": 2.025,
+    "frames": 61,
+    "words": [
+      {
+        "text": "ese",
+        "start": 0.203,
+        "end": 0.25
+      },
+      {
+        "text": "paciente",
+        "start": 0.296,
+        "end": 0.726
+      },
+      {
+        "text": "llama",
+        "start": 0.737,
+        "end": 0.981
+      },
+      {
+        "text": "a",
+        "start": 1.074,
+        "end": 1.121
+      },
+      {
+        "text": "otra",
+        "start": 1.202,
+        "end": 1.399
+      },
+      {
+        "text": "clínica.",
+        "start": 1.446,
+        "end": 2.025
+      }
+    ]
+  },
+  {
+    "file": "audio/03.mp3",
+    "seconds": 5.028,
+    "frames": 151,
+    "hold": 150,
+    "words": [
+      {
+        "text": "Clínica",
+        "start": 0.008,
+        "end": 0.508
+      },
+      {
+        "text": "Dental",
+        "start": 0.601,
+        "end": 1.053
+      },
+      {
+        "text": "Sonrisa,",
+        "start": 1.111,
+        "end": 1.947
+      },
+      {
+        "text": "le",
+        "start": 2.226,
+        "end": 2.296
+      },
+      {
+        "text": "atiende",
+        "start": 2.342,
+        "end": 2.644
+      },
+      {
+        "text": "Ximena.",
+        "start": 2.69,
+        "end": 3.283
+      },
+      {
+        "text": "¿En",
+        "start": 3.654,
+        "end": 3.968
+      },
+      {
+        "text": "qué",
+        "start": 4.037,
+        "end": 4.142
+      },
+      {
+        "text": "puedo",
+        "start": 4.176,
+        "end": 4.374
+      },
+      {
+        "text": "ayudarle?",
+        "start": 4.397,
+        "end": 5.028
+      }
+    ]
+  },
+  {
+    "file": "audio/04.mp3",
+    "seconds": 2.403,
+    "frames": 72,
+    "words": [
+      {
+        "text": "Esa",
+        "start": 0.032,
+        "end": 0.299
+      },
+      {
+        "text": "llamada",
+        "start": 0.322,
+        "end": 0.74
+      },
+      {
+        "text": "no",
+        "start": 0.926,
+        "end": 1.065
+      },
+      {
+        "text": "la",
+        "start": 1.111,
+        "end": 1.169
+      },
+      {
+        "text": "ha",
+        "start": 1.227,
+        "end": 1.274
+      },
+      {
+        "text": "cogido",
+        "start": 1.32,
+        "end": 1.634
+      },
+      {
+        "text": "una",
+        "start": 1.657,
+        "end": 1.761
+      },
+      {
+        "text": "persona.",
+        "start": 1.796,
+        "end": 2.403
+      }
+    ]
+  },
+  {
+    "file": "audio/05.mp3",
+    "seconds": 2.984,
+    "frames": 90,
+    "words": [
+      {
+        "text": "La",
+        "start": 0.066,
+        "end": 0.286
+      },
+      {
+        "text": "ha",
+        "start": 0.333,
+        "end": 0.379
+      },
+      {
+        "text": "cogido",
+        "start": 0.437,
+        "end": 0.82
+      },
+      {
+        "text": "Ximena,",
+        "start": 0.878,
+        "end": 1.517
+      },
+      {
+        "text": "recepcionista",
+        "start": 1.749,
+        "end": 2.457
+      },
+      {
+        "text": "con",
+        "start": 2.504,
+        "end": 2.631
+      },
+      {
+        "text": "IA.",
+        "start": 2.689,
+        "end": 2.984
+      }
+    ]
+  },
+  {
+    "file": "audio/06.mp3",
+    "seconds": 1.735,
+    "frames": 52,
+    "words": [
+      {
+        "text": "Y",
+        "start": 0.032,
+        "end": 0.102
+      },
+      {
+        "text": "el",
+        "start": 0.171,
+        "end": 0.252
+      },
+      {
+        "text": "nombre",
+        "start": 0.357,
+        "end": 0.728
+      },
+      {
+        "text": "lo",
+        "start": 0.856,
+        "end": 0.961
+      },
+      {
+        "text": "eliges",
+        "start": 1.007,
+        "end": 1.355
+      },
+      {
+        "text": "tú.",
+        "start": 1.425,
+        "end": 1.727
+      }
+    ]
+  },
+  {
+    "file": "audio/07.mp3",
+    "seconds": 2.884,
+    "frames": 87,
+    "words": [
+      {
+        "text": "Resuelve",
+        "start": 0.078,
+        "end": 0.472
+      },
+      {
+        "text": "dudas,",
+        "start": 0.507,
+        "end": 1.134
+      },
+      {
+        "text": "precios",
+        "start": 1.308,
+        "end": 1.889
+      },
+      {
+        "text": "y",
+        "start": 2.167,
+        "end": 2.225
+      },
+      {
+        "text": "horarios,",
+        "start": 2.26,
+        "end": 2.884
+      }
+    ]
+  },
+  {
+    "file": "audio/08.mp3",
+    "seconds": 1.789,
+    "frames": 54,
+    "words": [
+      {
+        "text": "solo",
+        "start": 0.179,
+        "end": 0.365
+      },
+      {
+        "text": "con",
+        "start": 0.4,
+        "end": 0.481
+      },
+      {
+        "text": "la",
+        "start": 0.504,
+        "end": 0.539
+      },
+      {
+        "text": "información",
+        "start": 0.574,
+        "end": 1.085
+      },
+      {
+        "text": "de",
+        "start": 1.108,
+        "end": 1.166
+      },
+      {
+        "text": "tu",
+        "start": 1.212,
+        "end": 1.27
+      },
+      {
+        "text": "clínica.",
+        "start": 1.305,
+        "end": 1.789
+      }
+    ]
+  },
+  {
+    "file": "audio/09.mp3",
+    "seconds": 2.217,
+    "frames": 67,
+    "words": [
+      {
+        "text": "Pregunta",
+        "start": 0.02,
+        "end": 0.415
+      },
+      {
+        "text": "el",
+        "start": 0.438,
+        "end": 0.473
+      },
+      {
+        "text": "motivo",
+        "start": 0.519,
+        "end": 0.902
+      },
+      {
+        "text": "y",
+        "start": 1.053,
+        "end": 1.123
+      },
+      {
+        "text": "detecta",
+        "start": 1.193,
+        "end": 1.541
+      },
+      {
+        "text": "urgencias.",
+        "start": 1.564,
+        "end": 2.217
+      }
+    ]
+  },
+  {
+    "file": "audio/10.mp3",
+    "seconds": 1.971,
+    "frames": 59,
+    "words": [
+      {
+        "text": "¿Solo",
+        "start": 0.0,
+        "end": 0.354
+      },
+      {
+        "text": "llamaba",
+        "start": 0.377,
+        "end": 0.702
+      },
+      {
+        "text": "para",
+        "start": 0.76,
+        "end": 0.911
+      },
+      {
+        "text": "preguntar",
+        "start": 0.946,
+        "end": 1.329
+      },
+      {
+        "text": "precios?",
+        "start": 1.387,
+        "end": 1.971
+      }
+    ]
+  },
+  {
+    "file": "audio/11.mp3",
+    "seconds": 2.512,
+    "frames": 75,
+    "words": [
+      {
+        "text": "Ximena",
+        "start": 0.107,
+        "end": 0.583
+      },
+      {
+        "text": "le",
+        "start": 0.815,
+        "end": 0.931
+      },
+      {
+        "text": "propone",
+        "start": 0.978,
+        "end": 1.396
+      },
+      {
+        "text": "un",
+        "start": 1.546,
+        "end": 1.686
+      },
+      {
+        "text": "día",
+        "start": 1.744,
+        "end": 1.895
+      },
+      {
+        "text": "para",
+        "start": 1.953,
+        "end": 2.08
+      },
+      {
+        "text": "venir.",
+        "start": 2.126,
+        "end": 2.512
+      }
+    ]
+  },
+  {
+    "file": "audio/12.mp3",
+    "seconds": 2.489,
+    "frames": 75,
+    "words": [
+      {
+        "text": "Busca",
+        "start": 0.039,
+        "end": 0.375
+      },
+      {
+        "text": "un",
+        "start": 0.422,
+        "end": 0.515
+      },
+      {
+        "text": "hueco",
+        "start": 0.573,
+        "end": 0.805
+      },
+      {
+        "text": "libre",
+        "start": 0.852,
+        "end": 1.153
+      },
+      {
+        "text": "en",
+        "start": 1.246,
+        "end": 1.374
+      },
+      {
+        "text": "tu",
+        "start": 1.444,
+        "end": 1.571
+      },
+      {
+        "text": "Google",
+        "start": 1.687,
+        "end": 1.92
+      },
+      {
+        "text": "Calendar,",
+        "start": 1.943,
+        "end": 2.465
+      }
+    ]
+  },
+  {
+    "file": "audio/13.mp3",
+    "seconds": 1.113,
+    "frames": 33,
+    "words": [
+      {
+        "text": "y",
+        "start": 0.048,
+        "end": 0.094
+      },
+      {
+        "text": "le",
+        "start": 0.152,
+        "end": 0.21
+      },
+      {
+        "text": "reserva",
+        "start": 0.269,
+        "end": 0.594
+      },
+      {
+        "text": "la",
+        "start": 0.628,
+        "end": 0.698
+      },
+      {
+        "text": "cita.",
+        "start": 0.733,
+        "end": 1.113
+      }
+    ]
+  },
+  {
+    "file": "audio/14.mp3",
+    "seconds": 1.574,
+    "frames": 47,
+    "words": [
+      {
+        "text": "Al",
+        "start": 0.03,
+        "end": 0.158
+      },
+      {
+        "text": "momento",
+        "start": 0.193,
+        "end": 0.599
+      },
+      {
+        "text": "te",
+        "start": 0.762,
+        "end": 0.866
+      },
+      {
+        "text": "llega",
+        "start": 0.889,
+        "end": 1.075
+      },
+      {
+        "text": "al",
+        "start": 1.087,
+        "end": 1.133
+      },
+      {
+        "text": "móvil,",
+        "start": 1.191,
+        "end": 1.551
+      }
+    ]
+  },
+  {
+    "file": "audio/15.mp3",
+    "seconds": 2.845,
+    "frames": 85,
+    "words": [
+      {
+        "text": "con",
+        "start": 0.036,
+        "end": 0.187
+      },
+      {
+        "text": "nombre,",
+        "start": 0.233,
+        "end": 0.675
+      },
+      {
+        "text": "teléfono,",
+        "start": 0.837,
+        "end": 1.499
+      },
+      {
+        "text": "motivo",
+        "start": 1.708,
+        "end": 2.161
+      },
+      {
+        "text": "y",
+        "start": 2.405,
+        "end": 2.463
+      },
+      {
+        "text": "hora.",
+        "start": 2.532,
+        "end": 2.845
+      }
+    ]
+  },
+  {
+    "file": "audio/16.mp3",
+    "seconds": 2.407,
+    "frames": 72,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.041,
+        "end": 0.099
+      },
+      {
+        "text": "mediodía,",
+        "start": 0.157,
+        "end": 0.819
+      },
+      {
+        "text": "de",
+        "start": 1.039,
+        "end": 1.12
+      },
+      {
+        "text": "noche",
+        "start": 1.179,
+        "end": 1.527
+      },
+      {
+        "text": "o",
+        "start": 1.747,
+        "end": 1.829
+      },
+      {
+        "text": "en",
+        "start": 1.864,
+        "end": 1.91
+      },
+      {
+        "text": "domingo:",
+        "start": 1.933,
+        "end": 2.407
+      }
+    ]
+  },
+  {
+    "file": "audio/17.mp3",
+    "seconds": 2.296,
+    "frames": 69,
+    "words": [
+      {
+        "text": "ninguna",
+        "start": 0.071,
+        "end": 0.442
+      },
+      {
+        "text": "llamada",
+        "start": 0.466,
+        "end": 0.849
+      },
+      {
+        "text": "se",
+        "start": 1.093,
+        "end": 1.243
+      },
+      {
+        "text": "queda",
+        "start": 1.29,
+        "end": 1.476
+      },
+      {
+        "text": "sin",
+        "start": 1.522,
+        "end": 1.661
+      },
+      {
+        "text": "contestar.",
+        "start": 1.708,
+        "end": 2.296
+      }
+    ]
+  },
+  {
+    "file": "audio/18.mp3",
+    "seconds": 1.825,
+    "frames": 55,
+    "words": [
+      {
+        "text": "Agenda",
+        "start": 0.077,
+        "end": 0.588
+      },
+      {
+        "text": "veinticuatro",
+        "start": 0.797,
+        "end": 1.377
+      },
+      {
+        "text": "siete.",
+        "start": 1.424,
+        "end": 1.825
+      }
+    ]
+  },
+  {
+    "file": "audio/19.mp3",
+    "seconds": 3.308,
+    "frames": 99,
+    "words": [
+      {
+        "text": "Pruébalo",
+        "start": 0.038,
+        "end": 0.386
+      },
+      {
+        "text": "tú",
+        "start": 0.433,
+        "end": 0.514
+      },
+      {
+        "text": "mismo:",
+        "start": 0.56,
+        "end": 1.071
+      },
+      {
+        "text": "habla",
+        "start": 1.675,
+        "end": 1.919
+      },
+      {
+        "text": "con",
+        "start": 1.965,
+        "end": 2.093
+      },
+      {
+        "text": "Ximena",
+        "start": 2.139,
+        "end": 2.464
+      },
+      {
+        "text": "ahora,",
+        "start": 2.499,
+        "end": 2.755
+      },
+      {
+        "text": "gratis.",
+        "start": 2.778,
+        "end": 3.308
+      }
+    ]
+  },
+  {
+    "file": "audio/20.mp3",
+    "seconds": 0.895,
+    "frames": 27,
+    "words": [
+      {
+        "text": "Pulsa",
+        "start": 0.019,
+        "end": 0.356
+      },
+      {
+        "text": "el",
+        "start": 0.379,
+        "end": 0.437
+      },
+      {
+        "text": "botón.",
+        "start": 0.472,
+        "end": 0.895
+      }
+    ]
+  }
+]
