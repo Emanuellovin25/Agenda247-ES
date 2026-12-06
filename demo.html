@@ -205,7 +205,7 @@
   </main>
 
 <script type="module">
-  // The call: a WebRTC session with the ElevenLabs agent. The token comes from the VOICE AI app
+  // The call: a WebRTC (or, as a fallback, WebSocket) session with the ElevenLabs agent. The token comes from the VOICE AI app
   // (/api/sofia-token is rewritten to it in vercel.json, so the page never leaves this site).
   const TOKEN_URL = "/api/sofia-token";
   const SDK = "https://cdn.jsdelivr.net/npm/@elevenlabs/client@1.38.0/+esm";
@@ -323,11 +323,14 @@
     try {
       const [res, sdk] = await Promise.all([fetch(TOKEN_URL, { method: "POST" }), import(SDK)]);
       const json = await res.json().catch(() => ({}));
-      if (!res.ok || !json.conversationToken) throw new Error();
+      if (!res.ok || !(json.conversationToken || json.signedUrl)) throw new Error();
       if (cancelled) return;
+      // WebRTC normally; WebSocket (signedUrl) when ElevenLabs has no WebRTC slots left
+      const link = json.conversationToken
+        ? { conversationToken: json.conversationToken, connectionType: "webrtc" }
+        : { signedUrl: json.signedUrl, connectionType: "websocket" };
       conv = await sdk.Conversation.startSession({
-        conversationToken: json.conversationToken,
-        connectionType: "webrtc",
+        ...link,
         dynamicVariables: json.dynamicVariables,
         onConnect: () => { connected = true; if (rung) answer(); },
         onModeChange: ({ mode }) => { if (mode === "speaking") answer(); },
