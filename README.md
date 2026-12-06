@@ -19,6 +19,6 @@ npx serve -l 4173 .
 
 - **Agentul vocal din demo** (`/api/ximena-token`) e tot agentul „Ximena” mexican din VOICE AI. Pagina spune acum „español de España”, deci trebuie făcut un agent cu voce și expresii din Spania și schimbat rewrite-ul din `vercel.json`.
 - **Videoul** e refăcut pentru Spania: textele și cadrele (60 €, móvil, hueco, clínica), vocea Marta (accent peninsular) dintr-o singură generare. Proiectul e în `video/` (vezi `video/README.md`).
-- **Fotografia din „Llamadas perdidas”** (`assets/img/photo-mx-clinica*.jpg`) are steagul Mexicului și Catedrala din CDMX: trebuie înlocuită. Higgsfield a refuzat generarea pe planul gratuit („Requires basic plan or higher”).
+- **Fotografia din „Llamadas perdidas”** e nouă: dentist și pacientă într-o clínica cu vedere spre o stradă din Madrid, generată cu AI (`assets/img/photo-es-clinica*.jpg`).
 - **Cerințele pentru un număr spaniol** (DNI/NIE, justificante de domicilio, CIF) trebuie confirmate cu furnizorul de telefonie.
 - Domeniul canonic, `og:url`, `share.jpg`, prețul și emailul din `site-config.js`, la fel ca la versiunea Mexic.
